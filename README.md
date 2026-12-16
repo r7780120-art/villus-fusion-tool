@@ -49,7 +49,3 @@ Supported titles: Persona 5 Royal (P5R), Persona 4 Golden (P4G), Persona 3 Reloa
 - 指定スキルを継承する合体ルートを検索
 - P5Rの電気椅子処刑アイテムと元ペルソナを検索
 - 簡体字中国語、繁体字中国語、英語、日本語に対応
-
----
-
-此公开仓库仅用于介绍和查找在线工具，不包含 Cloudflare Worker 后端源码。
