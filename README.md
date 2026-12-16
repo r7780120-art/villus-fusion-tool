@@ -4,7 +4,7 @@
 
 ## 简体中文
 
-面向 Persona 与 SMT 玩家的一站式在线面具／恶魔合体规划工具。
+面具合体计算器、Persona 合体计算器、仲魔合体计算器、恶魔合体计算器与合成规划工具。查询合体配方、规划最短合成路线，并查找指定技能的继承路径。
 
 支持作品：Persona 5 Royal (P5R)、Persona 4 Golden (P4G)、Persona 3 Reload (P3R)、Persona 3 Portable (P3P)、Shin Megami Tensei V: Vengeance (SMT5V)。
 
@@ -16,7 +16,7 @@
 
 ## 繁體中文
 
-為 Persona 與 SMT 玩家打造的線上面具／惡魔合體規劃工具。
+面具合體計算器、Persona 合體計算器、仲魔合體計算器、惡魔合體計算器與合成規劃工具。查詢合體配方、規劃最短合體路徑，並尋找指定技能的繼承路線。
 
 支援作品：Persona 5 Royal (P5R)、Persona 4 Golden (P4G)、Persona 3 Reload (P3R)、Persona 3 Portable (P3P)、Shin Megami Tensei V: Vengeance (SMT5V)。
 
@@ -28,7 +28,7 @@
 
 ## English
 
-A multilingual online Persona and SMT fusion planner.
+Persona fusion calculator, demon fusion calculator, and Persona/mask/demon fusion planner. Find fusion recipes, plan shortest routes, and check skill inheritance.
 
 Supported titles: Persona 5 Royal (P5R), Persona 4 Golden (P4G), Persona 3 Reload (P3R), Persona 3 Portable (P3P), and Shin Megami Tensei V: Vengeance (SMT5V).
 
@@ -40,7 +40,7 @@ Supported titles: Persona 5 Royal (P5R), Persona 4 Golden (P4G), Persona 3 Reloa
 
 ## 日本語
 
-ペルソナ／真・女神転生シリーズ向けの多言語対応オンライン合体プランナーです。
+ペルソナ合体計算機・仲魔／悪魔合体計算機。ペルソナ／面具／悪魔の合成プランニング、合体レシピ検索、最短ルートやスキル継承ルートの確認ができます。
 
 対応作品：Persona 5 Royal (P5R)、Persona 4 Golden (P4G)、Persona 3 Reload (P3R)、Persona 3 Portable (P3P)、Shin Megami Tensei V: Vengeance (SMT5V)。
 
